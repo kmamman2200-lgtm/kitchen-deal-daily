@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kmamman2200-lgtm.github.io/kitchen-deal-daily/sitemap.xml
